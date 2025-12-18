@@ -1,0 +1,15 @@
+date_iso,2025-12-15
+start_odometer_km,43000.0
+avg_km_per_liter,13.0
+fuel_type,gasolina
+fuel_price_per_liter,6.9
+app_fee_percent,0.0
+app_fee_fixed,0.0
+cost_per_km_extra,0.0
+fixed_costs_day,0.0
+min_gross_per_km,2.0
+min_net_profit,5.0
+min_net_per_hour,25.0
+target_net_day,0.0
+target_net_per_hour,0.0
+end_odometer_km,
